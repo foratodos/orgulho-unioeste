@@ -13,8 +13,8 @@ window.SITE_CONFIG = {
   // Cole a Project URL e a chave PÚBLICA (anon / publishable). Nunca use a
   // chave service_role/secret aqui: ela dá acesso total ao banco.
   // Se deixar vazio, o site cai no link externo "urlAbaixoAssinado".
-  supabaseUrl: "",
-  supabaseAnonKey: "",
+  supabaseUrl: "https://xkcdihjjfjxexqrlelcr.supabase.co",
+  supabaseAnonKey: "sb_publishable_8fDPAEiEkRYJAC_OXsaiyQ_PKJInWd9",
 
   // Link do formulário externo do abaixo-assinado (alternativa ao Supabase:
   // Google Forms, Tally etc.). Usado só quando o Supabase não está configurado.
