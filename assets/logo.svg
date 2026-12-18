@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 132" width="620" height="132" role="img" aria-labelledby="logo-titulo">
+  <title id="logo-titulo">Orguho de ser UNIOESTE</title>
+  <!--
+    Arte provisória. Para trocar pela logo final, substitua este arquivo
+    mantendo o nome assets/logo.svg (ou ajuste o src no index.html e no politica.html).
+    A ideia visual: a palavra "ORGULHO" partida, com o "L" cortado.
+  -->
+  <g font-family="'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif">
+    <!-- Emblema -->
+    <rect x="4" y="10" width="112" height="112" rx="20" fill="#0b3d6b"/>
+    <path d="M26 45c12-4 23-2 34 5 11-7 22-9 34-5v47c-12-4-23-2-34 5-11-7-22-9-34-5V45z" fill="#ffffff"/>
+    <path d="M60 50v47" stroke="#0b3d6b" stroke-width="4"/>
+    <path d="M22 105L98 27" stroke="#b3261e" stroke-width="10" stroke-linecap="round"/>
+
+    <!-- Palavra "ORGULHO" com o L cortado -->
+    <text x="138" y="69" font-size="57" font-weight="800" letter-spacing="2" fill="#0b3d6b" textLength="182" lengthAdjust="spacingAndGlyphs">ORGU</text>
+    <text x="358" y="69" font-size="57" font-weight="800" letter-spacing="2" fill="#0b3d6b" textLength="88" lengthAdjust="spacingAndGlyphs">HO</text>
+    <path d="M327 72L352 19" stroke="#b3261e" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Assinatura -->
+    <text x="140" y="106" font-size="25" font-weight="700" letter-spacing="4.2" fill="#1b7a4b">DE SER UNIOESTE</text>
+  </g>
+</svg>
